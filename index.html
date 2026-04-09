@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>MedService - Apteka</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f0f8f0; }
+        header { background: #00897b; color: white; padding: 1rem; }
+        .top-bar { background: #00695c; padding: 0.5rem; text-align: center; font-size: 0.9rem; }
+        nav { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; display: flex; align-items: center; gap: 8px; }
+        .menu { list-style: none; display: flex; gap: 20px; }
+        .menu a { color: white; text-decoration: none; }
+        main { max-width: 1000px; margin: 1rem auto; padding: 1rem; }
+        .hero { background: linear-gradient(135deg, #00897b, #26a69a); color: white; padding: 2rem; border-radius: 15px; text-align: center; margin-bottom: 2rem; }
+        .hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+        .search-box { background: white; padding: 1rem; border-radius: 10px; display: flex; gap: 10px; margin-bottom: 2rem; }
+        .search-box input { flex: 1; padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; }
+        .search-box button { background: #00897b; color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 5px; cursor: pointer; }
+        h2 { color: #00695c; margin-bottom: 1rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .card { background: white; padding: 1rem; border-radius: 10px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card .icon { font-size: 3rem; margin-bottom: 0.5rem; }
+        .card h3 { font-size: 1rem; margin-bottom: 0.3rem; color: #333; }
+        .card .price { color: #00897b; font-weight: bold; font-size: 1.1rem; margin: 0.5rem 0; }
+        .card button { background: #00897b; color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer; width: 100%; }
+        .categories { display: flex; gap: 10px; overflow-x: auto; margin-bottom: 2rem; }
+        .cat { background: white; padding: 0.8rem 1.5rem; border-radius: 20px; white-space: nowrap; text-decoration: none; color: #333; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .features { display: flex; justify-content: center; gap: 30px; margin: 2rem 0; }
+        .features div { text-align: center; }
+        .features span { font-size: 2rem; }
+        footer { background: #00695c; color: white; text-align: center; padding: 1rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="top-bar">📞 24/7 qo'llab-quvvatlash: +998 90 000-11-22</div>
+        <nav>
+            <div class="logo">💊 MedService</div>
+            <ul class="menu">
+                <li><a href="#">Bosh</a></li>
+                <li><a href="#">Mahsulotlar</a></li>
+                <li><a href="#">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Sog'liqingiz Bizning Ustuvorligimiz!</h1>
+            <p>Eng sifatli dorilar va maslahat. Onlayn buyurtma qiling.</p>
+        </section>
+        <div class="search-box">
+            <input type="text" placeholder="Dorini qidiring...">
+            <button>Qidirish</button>
+        </div>
+        <div class="categories">
+            <a href="#" class="cat">🤧 Shamollar</a>
+            <a href="#" class="cat">💊 Tabletkalar</a>
+            <a href="#" class="cat">🧴 Malhamlar</a>
+            <a href="#" class="cat">💉 Inyeksiyalar</a>
+            <a href="#" class="cat">🩺 Asboblar</a>
+            <a href="#" class="cat">🌿 O'simliklar</a>
+        </div>
+        <h2>📦 Mashhur Dorilar</h2>
+        <div class="grid">
+            <div class="card"><div class="icon">💊</div><h3>Paratsetamol</h3><p class="price">5,000 so'm</p><button>Sotib olish</button></div>
+            <div class="card"><div class="icon">💊</div><h3>Analgin</h3><p class="price">3,500 so'm</p><button>Sotib olish</button></div>
+            <div class="card"><div class="icon">🤧</div><h3>Teraflu</h3><p class="price">25,000 so'm</p><button>Sotib olish</button></div>
+            <div class="card"><div class="icon">🧴</div><h3>Oksalin</h3><p class="price">12,000 so'm</p><button>Sotib olish</button></div>
+            <div class="card"><div class="icon">💊</div><h3>No-shpa</h3><p class="price">8,000 so'm</p><button>Sotib olish</button></div>
+            <div class="card"><div class="icon">👁️</div><h3>Kapsiyun</h3><p class="price">15,000 so'm</p><button>Sotib olish</button></div>
+        </div>
+        <div class="features">
+            <div><span>🚚</span><h3>Yetkazish</h3><p>1-2 soatda</p></div>
+            <div><span>✅</span><h3>Sifat</h3><p>Kafolat</p></div>
+            <div><span>💰</span><h3>Arzon</h3><p>Narxlar</p></div>
+        </div>
+    </main>
+    <footer><p>&copy; 2026 MedService Apteka | Tel: +998 90 000-11-22</p></footer>
+</body>
+</html>
